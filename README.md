@@ -70,3 +70,10 @@ git push -u origin main
 ```
 
 For the assignment, deploy the production site from `main`.
+
+## Environment Workflow
+
+Development: dev
+Testing: test
+Production: main
+Cloud Platform: Vercel
